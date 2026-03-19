@@ -1,6 +1,6 @@
-# Guardian Beta Feedback
+# Guardian Feedback
 
-Thanks for beta testing Guardian! Use this repo to report bugs and request features.
+Thanks for trying Guardian! Use this repo to report bugs and request features.
 
 ## How to submit feedback
 
